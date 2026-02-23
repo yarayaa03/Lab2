@@ -11,6 +11,10 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
 from pathlib import Path
+import os
+
+TEMPLATE_DIR =os.path.join(BASE_DIR, "apps", "templates")
+TEMPLATES[0]['DIRS']= [TEMPLATE_DIR]
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
